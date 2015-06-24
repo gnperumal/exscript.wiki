@@ -12,7 +12,7 @@ h2. Further Information
 Here are some starting points for more info:
 
 * "Python code examples":http://github.com/gnperumal/exscript/tree/master/demos/
-* "API Documentation":http://gnperumal.github.com/exscript/api/
+* [[ExScript Python API]]
 * [[Template Examples]]
 * [[Installation Guide]]
 * [[Trouble Shooting]]
